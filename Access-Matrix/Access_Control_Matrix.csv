@@ -1,0 +1,7 @@
+User,Role,Assigned_Groups,Expected_Access,Actual_Status,Risk_Level
+amali.finance,Finance Officer,Finance_Team,Finance_Records_RW,Compliant,Low
+kasun.finance,Finance Manager,Finance_Team,Finance_Records_RW_Approve,Compliant,Low
+nuwan.it,IT Support Engineer,IT_Support;Administrators,System_Config_RW,Excessive_Admin_Privilege,Critical
+dilini.cs,Customer Service Rep,Customer_Service;Finance_Team,Support_Tickets_RW,Cross_Dept_Access,High
+sahan.audit,Internal Auditor,Audit_Compliance,Audit_Logs_R,Compliant,Low
+kavindu.left,Former Employee,Customer_Service,None_Disabled,Active_Leaver_Account,Critical
